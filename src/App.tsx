@@ -20,7 +20,7 @@ function App() {
 
     if(userInfo.name === "") {
   setErrors({
-    ...errors, name: "First Name cannot be empty"
+    ...errors, name: "First Name cannot be empty" //მიუბრუნდი ერრორებს
   })
 
   return;
@@ -30,12 +30,12 @@ function App() {
       setErrors({
     ...errors, lastName: "Last Name cannot be empty"
   }) 
-    return; 
+     
     }
 
      if (!validate(userInfo.email)) {
     setErrors(prev => ({ ...prev, email: "Invalid email address" }));
-    return;
+   
   }
 
   if(userInfo.password === "") {
@@ -66,6 +66,10 @@ const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     [event.target.name]: 
     event.target.value
   })
+
+
+
+  
 }
 
 
